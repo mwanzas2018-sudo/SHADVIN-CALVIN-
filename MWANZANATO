@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Mwanzagati Trading – Ultimate Service Delivery</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mwanzagati Trading – reliable supply-chain solutions across East & Southern Africa.">
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <h1 class="logo">Mwanzagati Trading</h1>
+    <nav>
+      <ul>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="btn">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section id="hero">
+  <div class="container hero-inner">
+    <h2>Ultimate Service Delivery</h2>
+    <p>Reliable sourcing, logistics & supply-chain solutions that keep your business moving.</p>
+    <a href="#book" class="btn cta">Book Now</a>
+  </div>
+</section>
+
+<section id="services" class="pad">
+  <div class="container">
+    <h3>Our Services</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Procurement</h4>
+        <p>End-to-end sourcing of quality commodities at competitive prices.</p>
+      </div>
+      <div class="card">
+        <h4>Logistics</h4>
+        <p>Multi-modal freight management—road, rail & sea—with real-time tracking.</p>
+      </div>
+      <div class="card">
+        <h4>Customs Clearance</h4>
+        <p>Fast, compliant border documentation and duty optimisation.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="pad bg-light">
+  <div class="container two-col">
+    <div>
+      <h3>About Mwanzagati Trading</h3>
+      <p>Founded in Lusaka and active across 12 African markets, we bridge supply and demand with integrity, speed and transparency. Our network of vetted suppliers and transporters guarantees on-time delivery, every time.</p>
+    </div>
+    <div>
+      <img src="https://images.unsplash.com/photo-1586528116311-ad8d3c2530f7?auto=format&fit=crop&w=800&q=60" alt="Logistics">
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="pad">
+  <div class="container">
+    <h3>Pricing Plans</h3>
+    <div class="grid price-grid">
+      <div class="price-card">
+        <h4>Starter</h4>
+        <div class="price">$500<span>/shipment</span></div>
+        <ul>
+          <li>Up to 5 t</li>
+          <li>Road freight</li>
+          <li>Basic tracking</li>
+        </ul>
+        <button class="btn outline" onclick="scrollToBook()">Select</button>
+      </div>
+      <div class="price-card featured">
+        <h4>Business</h4>
+        <div class="price">$1 200<span>/shipment</span></div>
+        <ul>
+          <li>Up to 20 t</li>
+          <li>Multi-modal</li>
+          <li>Real-time GPS</li>
+          <li>Customs handled</li>
+        </ul>
+        <button class="btn" onclick="scrollToBook()">Select</button>
+      </div>
+      <div class="price-card">
+        <h4>Enterprise</h4>
+        <div class="price">Custom</div>
+        <ul>
+          <li>Volume discounts</li>
+          <li>Dedicated agent</li>
+          <li>24/7 support</li>
+        </ul>
+        <button class="btn outline" onclick="scrollToBook()">Contact</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="testimonials" class="pad bg-light">
+  <div class="container">
+    <h3>What Our Clients Say</h3>
+    <div class="grid">
+      <blockquote>
+        <p>“Mwanzagati cut our import lead-time by 40 %—outstanding communication throughout.”</p>
+        <cite>— Chileshe M., Retail Chain Director</cite>
+      </blockquote>
+      <blockquote>
+        <p>“Transparent pricing and zero hidden fees. Highly recommend for SME procurement.”</p>
+        <cite>— Thandiwe L., Manufacturing MD</cite>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="book" class="pad">
+  <div class="container">
+    <h3>Book Your Shipment</h3>
+    <form action="https://formspree.io/f/your-form-id" method="POST" class="two-col">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Email" required>
+      <input type="tel" name="phone" placeholder="Phone">
+      <select name="service" required>
+        <option value="">Select service</option>
+        <option>Procurement</option>
+        <option>Logistics</option>
+        <option>Customs</option>
+        <option>End-to-end</option>
+      </select>
+      <textarea name="details" placeholder="Cargo details, weight, route…" rows="4" required></textarea>
+      <button type="submit" class="btn full-width">Get Quote</button>
+    </form>
+    <p class="small">We’ll reply within 2 business hours.</p>
+  </div>
+</section>
+
+<section id="contact" class="pad bg-light">
+  <div class="container two-col">
+    <div>
+      <h3>Contact Us</h3>
+      <p><strong>Email:</strong> info@mwanzagatitrading.com</p>
+      <p><strong>Call/WhatsApp:</strong> +260 97 123 4567</p>
+      <p><strong>Address:</strong> 3473 Manda Hill Rd, Lusaka, Zambia</p>
+    </div>
+    <div>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15853.571782322286!2d28.316079!3d-15.406251!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTXCsDI0JzIyLjUiUyAyOMKwMTgnNTguMyJF!5e0!3m2!1sen!2sza!4v1672530000000" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>&copy; <span id="yr"></span> Mwanzagati Trading. All rights reserved.</p>
+    <div class="social">
+      <a href="#">LinkedIn</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
